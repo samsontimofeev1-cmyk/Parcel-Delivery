@@ -37,3 +37,7 @@ Assets/Editor/ParcelBuild.cs — настройка и экспорт APK.
 
 Assets/EditableModels/ — 25 самостоятельных FBX моделей транспорта, персонажей и предметов.
 Tools/verify_project.py — проверка геометрических данных и связей карты без Unity.
+
+## Версия GitHub / Unity Cloud
+Данные world.bytes хранятся в GZip без потерь; загрузчик Unity автоматически распаковывает их.
+В корне репозитория находится проект Unity (Assets, Packages, ProjectSettings).
